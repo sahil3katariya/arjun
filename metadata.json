@@ -1,0 +1,6 @@
+{
+  "name": "PARTH DIAMOND — Fine Jewellery (Founder: Mahipatbhai Nakum)",
+  "description": "Indian fine jewellery export house founded by Mahipatbhai Nakum, exporting certified 22K/24K gold and GIA diamonds directly from India to clients worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
